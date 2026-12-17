@@ -2,13 +2,13 @@
 
 An interactive, beginner-friendly Streamlit web application that estimates Titanic passenger survival probability using a trained Decision Tree classifier. Built as an educational Data Science & AI portfolio project — it collects no personal data and is not intended as real-world advice.
 
-## Live Demo & Screenshot
+## Live Demo
 
-- **Live App:** `[Add your Streamlit Community Cloud URL here]`
-- **Screenshot:**
+- **Live App:** https://kjdimmw9ffpx7wtce5f5oq.streamlit.app
 
-  ![Titanic Survival Predictor Screenshot](screenshot.png)
-  *(Replace `screenshot.png` with a screenshot of a prediction from the running app.)*
+## Prediction Screenshot
+
+![Prediction screenshot](screenshot.png)
 
 ## Model Overview & Accuracy
 
